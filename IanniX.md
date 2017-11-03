@@ -1,1 +1,1 @@
-IanniX documentation can be found here : [http://www.iannix.org/documentation/EN/](http://www.iannix.org/documentation/EN/)
+IanniX documentation can be found here : [http://www.iannix.org/download/documentation.pdf]
