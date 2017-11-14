@@ -1,6 +1,3 @@
-2 User interface
-=================
-
 IanniX user interface comprehends a main window with operative functions that allow the user to create, edit, and play their own scores. Additionally, a series of secondary windows is supplied for visualization purposes, editing, and support.
 
 2.1 Main window
@@ -133,7 +130,7 @@ To combine numeric variables with text commands, the concatenation operator (`+`
 
 `run("setPos current " + x_value + " " + y_value + " 0"); `
 
-sets the position of current object according to user-defined variables (`value_x` and `value_y`).
+sets the position of current object according to user-defined variables (`x_value` and `y_value`).
 
 **Fig. 7. Script editor.**
 
