@@ -59,7 +59,7 @@ Cursor movement is subject to global transport controls. However, cursors have s
 * *cursor master speed*; it applies a multiplication factor to the attribute above; default value is 1, while 0 is used to stop the cursor;
 * *loop pattern*; it can be one run (1 0), loop (1), single round trip (1 -1 0), or loop round trip on curve (1 -1);
 * *easing curve*; it manages cursor acceleration on the support curve; the acceleration pattern can be chosen from 44 presets.
-* *offset [s]*; this attribute is used to edit loop interval and starting position; negative values introduce a delay before start.
+* *offset* [s]; this attribute is used to edit loop interval and starting position; negative values introduce a delay before start.
 
 3.3 Triggers
 ------------
