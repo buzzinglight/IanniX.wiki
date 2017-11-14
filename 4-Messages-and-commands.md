@@ -17,13 +17,13 @@ osc://ip_out:port_out/cursor cursor_id cursor_xPos cursor_yPos cursor_zPos 0.1 a
 ```
 Seven communication protocols are supported for data transmission. In a message, they are declared as follows:
 
-* `osc` - OpenSoundControl message;
-* `direct` - IanniX recursive/loopback message;
-* `midi` - MIDI message;
-* `serial` - ASCII string through serial port connectivity;
-* `http` - HTTP request to a web page or service;
-* `udp` - Raw UDP message;
-* `tcp` - XML over TCP message.
+* `osc` - OpenSoundControl message (cf. Chap. 5.1.1);
+* `direct` - IanniX recursive/loopback message (cf. Chap. 5.4.1);
+* `midi` - MIDI message (cf. Chap. 5.2);
+* `serial` - ASCII string through serial port connectivity (cf. Chap. 5.3);
+* `http` - HTTP request to a web page or service (cf. Chap. 5.1.4);
+* `udp` - Raw UDP message (cf. Chap. 5.1.2);
+* `tcp` - XML over TCP message (cf. Chap. 5.1.3).
 
 ### 4.1.1 Cursor-related variables
 
@@ -97,7 +97,7 @@ Triggers can also report a variable related to cursors and vice versa. But while
 
 *Transport* variables are useful for synchronization purposes during the communication with other software (e.g. programming environments and sequencers):
 
-* `timetag` - OSC time tag (cf. Chap. 4.3.1);
+* `timetag` - OSC time tag (cf. Chap. 5.1.1);
 * `status` - global playback status (play, stop, or fast rewind);
 * `global_time` - elapsed time [s];
 * `global_time_verbose` - timecode (mmm:ss:fff).
