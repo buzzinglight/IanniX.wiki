@@ -1,4 +1,4 @@
-IanniX scores are built combining three types of abstract objects – curves, cursors, and triggers – in a three-dimensional representation system. Objects can be arranged through IanniX GUI (cf. Chap. 2.1.2), JavaScript (cf. Chap. 2.2.1), or commands received from third-party applications that use a compatible network protocol (cf. Chap. 4.3). Changes can be made in the score also during the performance.
+IanniX scores are built combining three types of abstract objects – curves, cursors, and triggers – in a three-dimensional representation system. Objects can be arranged through IanniX GUI (cf. Chap. 2.1.2), JavaScript (cf. Chap. 2.2.1), or commands received from third-party applications that use a compatible network protocol (cf. Chap. 5.1). Changes can be made in the score also during the performance.
 
 In the definition of a score, every IanniX object has a series of general attributes that are customizable by the user: 
 
@@ -70,7 +70,7 @@ In their default appearance, triggers are spherical objects with the capability 
 
 **Fig. 11. Trigger fired by a cursor moving on a timeline.**
 
-For example, triggers can produce MIDI note messages in order to play a sequence of sounds on an external MIDI device (cf. Chap. 4.4). In this case, the trigger-specific *duration* [s] attribute should be set for each note according to needs. However, triggers are able to control any sort of event, from operations on data flow to final media, depending on the software or hardware linked to IanniX. In particular, three-dimensionality of space may lead to unusual ways of conceiving a score.
+For example, triggers can produce MIDI note messages in order to play a sequence of sounds on an external MIDI device (cf. Chap. 5.1). In this case, the trigger-specific *duration* [s] attribute should be set for each note according to needs. However, triggers are able to control any sort of event, from operations on data flow to final media, depending on the software or hardware linked to IanniX. In particular, three-dimensionality of space may lead to unusual ways of conceiving a score.
 
 ![](https://raw.githubusercontent.com/buzzinglight/IanniX/master/Documentation/fig_12.png)
 
