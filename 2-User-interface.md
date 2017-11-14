@@ -5,6 +5,8 @@ IanniX user interface comprehends a main window with operative functions that al
 
 Based on a user-friendly graphical approach, it represents the basic interface between user and score. Most actions can be carried out through this window, which is divided into four parts:
 
+![](https://raw.githubusercontent.com/buzzinglight/IanniX/master/Documentation/fig_1.png)
+
 **Fig. 1. Main window divided into four sections.**
 
 1. **visualization**; the score rendering area consists in a representation of a three-dimensional space for viewing and manipulating IanniX objects directly;
@@ -35,6 +37,8 @@ In order to facilitate objects positioning, grid and axes are displayed as a spa
 
 IanniX objects (cf. Chap. 3) can be drawn and added directly to the score by selecting them from the *Objects creation* toolbar:
 
+![](https://raw.githubusercontent.com/buzzinglight/IanniX/master/Documentation/fig_2.png)
+
 **Fig. 2. *Objects creation* toolbar.**
 
 1. add a trigger;
@@ -54,6 +58,8 @@ Cursors and triggers are capable of sending messages through various protocols (
 In addition to default IanniX objects, the user can import background images, text and SVG files (to be converted into IanniX curves) from *Menu bar / File*.
 
 Further features are available from the *View options* and *Window options* toolbars:
+
+![](https://raw.githubusercontent.com/buzzinglight/IanniX/master/Documentation/fig_3.png)
 
 **Fig. 3. View and window options.**
 
@@ -77,6 +83,8 @@ Further features are available from the *View options* and *Window options* tool
 
 The *Transport* panel includes the main sequencing controls for moving along the score (i.e. play, stop, and fast rewind) and for changing the global playback speed through a multiplication factor. It also integrates IanniX performance settings:
 
+![](https://raw.githubusercontent.com/buzzinglight/IanniX/master/Documentation/fig_4.png)
+
 **Fig. 4. *Transport* panel.**
 
 * an instantaneous message log that displays the last message sent or received;
@@ -87,6 +95,8 @@ The *Transport* panel includes the main sequencing controls for moving along the
 ### 2.1.4 Inspection
 
 The *Inspector* panel is an essential tool for the management of IanniX scores and objects, and for the configuration of communication interfaces. It is subdivided into four tabs:
+
+![](https://raw.githubusercontent.com/buzzinglight/IanniX/master/Documentation/fig_5.png)
 
 **Fig. 5. *Inspector* panel.**
 
@@ -106,11 +116,17 @@ From the main window, the user can access to additional resources:
 * *Helper*; the help window is a useful resource for the assistance on actions performed through graphical user interface; it shows specific tips and advice as well as a list of IanniX commands corresponding to user actions;
 * *Script editor*; this allows the user to edit the score file.
 
+![](https://raw.githubusercontent.com/buzzinglight/IanniX/master/Documentation/fig_6.png)
+
 **Fig. 6. Message editor.**
 
 ### 2.2.1 Script editor
 
 The script editor offers an advanced approach to score through JavaScript language, which underlies IanniX score files. Even with a limited knowledge of JavaScript, various features can be implemented (cf. Chap. 4.6.1). Also, the lower section of its window shows a summary of functions, commands, and variables, with a view to adding them easily in the script.
+
+![](https://raw.githubusercontent.com/buzzinglight/IanniX/master/Documentation/fig_7.png)
+
+**Fig. 7. Script editor.**
 
 IanniX introduces a specific function for sending commands to the sequencer in order to perform an action in the score: `run()`. Commands must be provided to `run()` as a single string. General syntax is always:
 ```
@@ -131,8 +147,6 @@ To combine numeric variables with text commands, the concatenation operator (`+`
 run("setPos current " + x_value + " " + y_value + " 0");
 ```
 sets the position of current object according to user-defined variables (`x_value` and `y_value`).
-
-**Fig. 7. Script editor.**
 
 Overall, a score file usually comprises six sections defined by JavaScript methods:
 
