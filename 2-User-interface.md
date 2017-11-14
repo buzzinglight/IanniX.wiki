@@ -103,14 +103,14 @@ The *Inspector* panel is an essential tool for the management of IanniX scores a
 * *FILES*; a file browser for the management of IanniX scores;
 * *INFOS*; through this section, users can visualize and edit object attributes (cf. Chap. 3) as well as global colors and textures; features are ordered into five further tabs: *General*, *3D Space*, *Time*, *Messages*, and *Resources*;
 * *OBJECTS*; this shows a list of all objects included in the current score, and also permits selection, *mute* and *solo* functions for each object (cf. Fig. 1);
-* *CONFIG*; a section which comprehends a full message log as well as the configuration of supported interfaces: *Network* (cf. Chap. 4.3), *MIDI* (cf. Chap. 4.4), *Arduino* (cf. Chap. 4.5), and *Software* (cf. Chap. 4.6).
+* *CONFIG*; a section which comprehends a full message log as well as the configuration of supported interfaces: *Network* (cf. Chap. 5.1), *MIDI* (cf. Chap. 5.2), *Arduino* (cf. Chap. 5.2), and *Software* (cf. Chap. 5.4).
 
 2.2 Secondary windows
 ---------------------
 
 From the main window, the user can access to additional resources:
 
-* *Message editor* (cf. Fig. 6); this window is used to set up the score data to be sent to external devices or IanniX itself (cf. Chap. 4.6.1); every cursor or trigger is capable of sending messages defined by communication protocol, address, and a series of variables (cf. Chap. 4.1);
+* *Message editor* (cf. Fig. 6); this window is used to set up the score data to be sent to external devices or IanniX itself (cf. Chap. 5.4.1); every cursor or trigger is capable of sending messages defined by communication protocol, address, and a series of variables (cf. Chap. 4.1);
 * *Render (performance mode)*; in this mode, the user can take advantage of dual display output, for instance by using the second output to make a video projection while keeping preview and control of the score on the main display;
 * *Timer*; an additional window that displays the timecode;
 * *Helper*; the help window is a useful resource for the assistance on actions performed through graphical user interface; it shows specific tips and advice as well as a list of IanniX commands corresponding to user actions;
@@ -122,7 +122,7 @@ From the main window, the user can access to additional resources:
 
 ### 2.2.1 Script editor
 
-The script editor offers an advanced approach to score through JavaScript language, which underlies IanniX score files. Even with a limited knowledge of JavaScript, various features can be implemented (cf. Chap. 4.6.1). Also, the lower section of its window shows a summary of functions, commands, and variables, with a view to adding them easily in the script.
+The script editor offers an advanced approach to score through JavaScript language, which underlies IanniX score files. Even with a limited knowledge of JavaScript, various features can be implemented (cf. Chap. 5.4.1). Also, the lower section of its window shows a summary of functions, commands, and variables, with a view to adding them easily in the script.
 
 ![](https://raw.githubusercontent.com/buzzinglight/IanniX/master/Documentation/fig_7.png)
 
