@@ -104,7 +104,7 @@ Through MIDI output, IanniX cursors and triggers may send several types of messa
    ```
    midi://midi_out/pgm <MIDI channel> <program number>
    ```
-* *Pitch Bend Change* * message
+* *Pitch Bend Change* message
    ```
   midi://midi_out/bend <MIDI channel> <value>
    ```
@@ -115,7 +115,7 @@ midi://midi_out/note <MIDI channel> <note number> {parseInt(trigger_label)} <dur
 Due to the format of MIDI messages, IanniX can not receive commands directly from an external MIDI device. However, this protocol can be still used for control purposes by implementing a custom script that generates a command or an action according to incoming messages (cf. Chap. 2.2.1).
 
 5.3 Serial interface
---------
+--------------------
 
 This interface is oriented to the communication with prototyping kits and microcontroller boards – such as Arduino – through serial port connectivity (UART). Intended uses of IanniX serial interface include the control of actuators and the reception of sensor data. Serial port path and settings are customizable from *Inspector / CONFIG / Arduino*.
 
