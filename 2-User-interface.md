@@ -113,13 +113,13 @@ From the main window, the user can access to additional resources:
 The script editor offers an advanced approach to score through JavaScript language, which underlies IanniX score files. Even with a limited knowledge of JavaScript, various features can be implemented (cf. Chap. 4.6.1). Also, the lower section of its window shows a summary of functions, commands, and variables, with a view to adding them easily in the script.
 
 IanniX introduces a specific function for sending commands to the sequencer in order to perform an action in the score: `run()`. Commands must be provided to `run()` as a single string. General syntax is always:
-
-`run("<command name> <target> <arguments>");`
-
+```
+run("<command name> <target> <arguments>");
+```
 For example:
-
-`run("setPos current 0 0 0");`
-
+```
+run("setPos current 0 0 0");
+```
 sets the position of current object to the center of the score (X=0; Y=0; Z=0). A list of custom functions can be consulted from the JavaScript Library included in the software package.
 
 Commands are described extensively in Chap. 4.2; still, users can learn them in a practical manner by performing actions through graphical user interface and then finding the corresponding syntax from the *Helper*.
@@ -127,9 +127,9 @@ Commands are described extensively in Chap. 4.2; still, users can learn them in 
 Possible targets are: an object ID (number), a group ID (string name of the object group), `all` (all objects), `current` (last used ID), and `lastCurve` (last used curve).
 
 To combine numeric variables with text commands, the concatenation operator (`+`) must be used in order to produce a string. For example:
-
-`run("setPos current " + x_value + " " + y_value + " 0"); `
-
+```
+run("setPos current " + x_value + " " + y_value + " 0");
+```
 sets the position of current object according to user-defined variables (`x_value` and `y_value`).
 
 **Fig. 7. Script editor.**
@@ -137,22 +137,18 @@ sets the position of current object according to user-defined variables (`x_valu
 Overall, a score file usually comprises six sections defined by JavaScript methods:
 
 * `askUserForParameters()`; this method is called first, as it permits the user to set global variables for the subsequent generation of the score through script; the syntax is:
-
-  `title("<displayed box title>");`
-
-  `ask("<menu label>", "<parameter label>", "<parameter name>", <default value>);`
-
+   ```
+  title("<displayed box title>");
+  ask("<menu label>", "<parameter label>", "<parameter name>", <default value>);
+   ```
 * `makeWithScript()`; this core section is reserved to user input of code for the generation of the score (cf. Fig. 7); actions and operations are performed at the opening of a IanniX file;
 * `onIncomingMessage(protocol, host, port, destination, values)`; this method is called when an incoming message is received; it is used to correlate scripts with specific input messages; for example, the position on X axis of an object (ID=3) can be adjusted by an external device that communicates through OSC protocol (cf. Chap 5.3.1):
-
-  `if((protocol == "osc") && (destination == "/1/fader1")) {`
-
-  `var x_position = parseFloat(values[0]);`
-
-  `run("setPos 3 " + x_position + " 0 0");`
-
-  `}`
-
+   ```
+   if((protocol == "osc") && (destination == "/1/fader1")) {
+   var x_position = parseFloat(values[0]);
+   run("setPos 3 " + x_position + " 0 0");
+   }
+   ```
 * `madeThroughGUI()`; this method stores all actions made through graphical user interface; users should not edit this section, as it is automatically overwritten when score is saved;
 * `madeThroughInterfaces()`; this method stores the actions made by third-party devices through compatible interfaces; even in this case, users are not allowed to make changes from the script editor;
 * `alterateWithScript()`; this method is called last for enabling the user to add scripts with highest priority; it can be used to modify a hand-drawn score or to remove changes added accidentally by external commands.
