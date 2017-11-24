@@ -23,6 +23,3 @@ In relation to their functionality and to the interaction mode with third-party 
 * **generative score**; it is produced by algorithms written in [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) and can evolve either in a predetermined way or not; therefore, the script generates the score as output (cf. Chap. 2.2.1);
 * **interactive score**; being based on human-computer interaction or software interaction, it involves the cooperation between various entities; in this context, IanniX may act as a mapping device but also introduces compositional and temporal dimensions; a bi-directional data flow is involved;
 * **recursive score**; IanniX can control itself, that is to say the output related to an object can be received as input command for controlling either the sequencer or another object; in some cases, this may imply feedback or deformation of the score as a function of time (cf. Chap. 5.4.1).
-
-***
-Copyright (C) 2016-2017 - Julian Scordato
