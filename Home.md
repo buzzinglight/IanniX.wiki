@@ -36,4 +36,4 @@
  5.3 Serial interface<br>
  5.4 Software interfaces<br>
  5.4.1 Recursivity (direct interface)<br>
- 5.4.2 Syphon<br>
+ 5.4.2 Syphon
