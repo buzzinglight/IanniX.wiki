@@ -37,6 +37,3 @@
  5.4 Software interfaces<br>
  5.4.1 Recursivity (direct interface)<br>
  5.4.2 Syphon<br>
-
-***
-Copyright (C) 2016-2017 - Julian Scordato
