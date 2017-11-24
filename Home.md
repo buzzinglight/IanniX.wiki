@@ -1,20 +1,20 @@
 ![IanniX](https://github.com/buzzinglight/IanniX/raw/master/Documentation/fig_0.png)
 
-1. [What is IanniX?](https://github.com/buzzinglight/IanniX/wiki/1-What-is-IanniX%3F)<br>
+1. [What is IanniX?](https://github.com/buzzinglight/IanniX/wiki/1.-What-is-IanniX%3F)<br>
  1.1 Main applications<br>
  1.2 Classification of IanniX scores<br>
-2. [User interface](https://github.com/buzzinglight/IanniX/wiki/2-User-interface)<br>
+2. [User interface](https://github.com/buzzinglight/IanniX/wiki/2.-User-interface)<br>
  2.1 Main window<br>
  2.1.1 Visualization<br>
  2.1.2 Creation<br>
  2.1.3 Position<br>
  2.1.4 Inspection<br>
  2.2 Secondary windows<br>
-3. [IanniX objects](https://github.com/buzzinglight/IanniX/wiki/3-IanniX-objects)<br>
+3. [IanniX objects](https://github.com/buzzinglight/IanniX/wiki/3.-IanniX-objects)<br>
  3.1 Curves<br>
  3.2 Cursors<br>
  3.3 Triggers<br>
-4. [Messages and commands](https://github.com/buzzinglight/IanniX/wiki/4-Messages-and-commands)<br>
+4. [Messages and commands](https://github.com/buzzinglight/IanniX/wiki/4.-Messages-and-commands)<br>
  4.1 Sent messages<br>
  4.1.1 Cursor-related variables<br>
  4.1.2 Trigger-related variables<br>
@@ -26,7 +26,7 @@
  4.2.4 Object appearance<br>
  4.2.5 Object behavior<br>
  4.2.6 Sequencing<br>
-5. [Interfacing IanniX](https://github.com/buzzinglight/IanniX/wiki/5-Interfacing-IanniX)<br>
+5. [Interfacing IanniX](https://github.com/buzzinglight/IanniX/wiki/5.-Interfacing-IanniX)<br>
  5.1 Network protocols<br>
  5.1.1 OSC<br>
  5.1.2 Raw UDP<br>
