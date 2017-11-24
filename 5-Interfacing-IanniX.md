@@ -213,6 +213,3 @@ In addition, since version 0.9.17, IanniX supports Syphon input for adding custo
 ![](https://raw.githubusercontent.com/buzzinglight/IanniX/master/Documentation/fig_16.png)
 
 **Fig. 16. IanniX score imported into MadMapper while running.**
-
-***
-Copyright (C) 2016-2017 - Julian Scordato
