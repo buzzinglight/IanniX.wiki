@@ -205,6 +205,3 @@ IanniX command messages are received from compatible network protocols as well a
 * `fastrewind` - reset the score to initial position
 * `goto <time [s]>` - go to a specific timecode
 * `speed <factor>` - change the global speed factor in relation to grid
-
-***
-Copyright (C) 2016-2017 - Julian Scordato
