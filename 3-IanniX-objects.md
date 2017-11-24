@@ -75,6 +75,3 @@ For example, triggers can produce MIDI note messages in order to play a sequence
 ![](https://raw.githubusercontent.com/buzzinglight/IanniX/master/Documentation/fig_12.png)
 
 **Fig. 12. Triggers, cursors, and curves in a three-dimensional score example (*Random 3D lines.iannix*).**
-
-***
-Copyright (C) 2016-2017 - Julian Scordato
