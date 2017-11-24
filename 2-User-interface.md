@@ -166,6 +166,3 @@ Overall, a score file usually comprises six sections defined by JavaScript metho
 * `madeThroughGUI()`; this method stores all actions made through graphical user interface; users should not edit this section, as it is automatically overwritten when score is saved;
 * `madeThroughInterfaces()`; this method stores the actions made by third-party devices through compatible interfaces; even in this case, users are not allowed to make changes from the script editor;
 * `alterateWithScript()`; this method is called last for enabling the user to add scripts with highest priority; it can be used to modify a hand-drawn score or to remove changes added accidentally by external commands.
-
-***
-Copyright (C) 2016-2017 - Julian Scordato
