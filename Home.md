@@ -1,4 +1,4 @@
-![IanniX](https://github.com/buzzinglight/IanniX/raw/master/Documentation/fig_0.png)
+<img align="right" src="https://github.com/buzzinglight/IanniX/raw/master/Documentation/fig_0.png" alt="IanniX">
 
 1. [What is IanniX?](https://github.com/buzzinglight/IanniX/wiki/1.-What-is-IanniX%3F)<br>
  1.1 Main applications<br>
